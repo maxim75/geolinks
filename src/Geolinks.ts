@@ -25,19 +25,19 @@ function toDms(deg: any) {
   return [d, m, sd];
 }
 
-const toRad = function(x: number) {
+const toRad = function (x: number) {
   return (x * Math.PI) / 180;
 };
 
-const toDegrees = function(x: number) {
+const toDegrees = function (x: number) {
   return (x * 180) / Math.PI;
 };
 
-const zoomToRadius = function(zoom: number) {
+const zoomToRadius = function (zoom: number) {
   return 5;
 };
 
-const toBoundingBox = function(data: any) {
+const toBoundingBox = function (data: any) {
   const R = 6371; // earth radius in km
   const radius = zoomToRadius(data.zoom); // km
 
@@ -60,7 +60,7 @@ const defaultData: LocationData = {
   language: 'en',
 };
 
-const extendObject = function(obj1: any, obj2: any) {
+const extendObject = function (obj1: any, obj2: any) {
   for (const i in obj2) {
     if (!obj1.hasOwnProperty(i)) {
       obj1[i] = obj2[i];
@@ -77,37 +77,37 @@ const converters: any = {
   '{titlee}': (data: LocationData) => encodeURIComponent(data.title || ''),
   '{language}': (data: LocationData) => data.language || 'en',
   '{latdegabs}': (data: LocationData) => Math.abs(toDms(data.lat)[0]),
-  '{latminint}': function(data: LocationData) {
+  '{latminint}': function (data: LocationData) {
     return toDms(data.lat)[1];
   },
-  '{latsecdec}': function(data: LocationData) {
+  '{latsecdec}': function (data: LocationData) {
     return toDms(data.lat)[2].toFixed(4);
   },
-  '{latNS}': function(data: LocationData) {
+  '{latNS}': function (data: LocationData) {
     return data.lat < 0 ? 'S' : 'N';
   },
-  '{londegabs}': function(data: LocationData) {
+  '{londegabs}': function (data: LocationData) {
     return Math.abs(toDms(data.lng)[0]);
   },
-  '{lonminint}': function(data: LocationData) {
+  '{lonminint}': function (data: LocationData) {
     return toDms(data.lng)[1];
   },
-  '{lonsecdec}': function(data: LocationData) {
+  '{lonsecdec}': function (data: LocationData) {
     return toDms(data.lng)[2].toFixed(4);
   },
-  '{lonEW}': function(data: LocationData) {
+  '{lonEW}': function (data: LocationData) {
     return data.lng < 0 ? 'W' : 'E';
   },
-  '{bbSouth}': function(data: LocationData) {
+  '{bbSouth}': function (data: LocationData) {
     return toBoundingBox(data).south;
   },
-  '{bbNorth}': function(data: LocationData) {
+  '{bbNorth}': function (data: LocationData) {
     return toBoundingBox(data).north;
   },
-  '{bbEast}': function(data: LocationData) {
+  '{bbEast}': function (data: LocationData) {
     return toBoundingBox(data).east;
   },
-  '{bbWest}': function(data: LocationData) {
+  '{bbWest}': function (data: LocationData) {
     return toBoundingBox(data).west;
   },
 };
@@ -116,7 +116,7 @@ const parsers = [
   {
     n: 'geohack',
     r: /https:\/\/tools.wmflabs.org\/geohack.*=(-?\d+\.?\d+?)_([NS])_(-?\d+\.?\d+?)_([EW])/,
-    f: function(r: any) {
+    f: function (r: any) {
       if (r && r.length === 5) {
         const zoom = Math.floor(parseFloat(r[3]));
         return { lat: r[1], lng: r[3] };
@@ -128,7 +128,7 @@ const parsers = [
   {
     n: 'Google Maps',
     r: /https?:\/\/www\.google\..*@(-?\d+\.\d+),(-?\d+\.\d+),(\d+\.?\d?)+z/,
-    f: function(r: any) {
+    f: function (r: any) {
       if (r && r.length === 4) {
         const zoom = Math.floor(parseFloat(r[3]));
         return { lat: r[1], lng: r[2], zoom: zoom };
@@ -140,35 +140,35 @@ const parsers = [
   {
     n: 'lat,lng',
     r: /(-?\d+\.\d+)[;, ](-?\d+\.\d+)/,
-    f: function(r: any) {
+    f: function (r: any) {
       return r && r.length === 3 ? { lat: r[1], lng: r[2] } : null;
     },
   },
 ];
 
-const getLinkFromTemplate = function(template: string, data: LocationData) {
-  const convertFunc = function(x: string) {
+const getLinkFromTemplate = function (template: string, data: LocationData) {
+  const convertFunc = function (x: string) {
     return converters[x] ? converters[x](data) : x;
   };
   return template.replace(fieldMatchRegExp, convertFunc);
 };
 
-const getFieldsFromTemplate = function(template: string) {
+const getFieldsFromTemplate = function (template: string) {
   return template.match(fieldMatchRegExp);
 };
 
-export function getLink (resourceId: string, data: LocationData): string {
+export function getLink(resourceId: string, data: LocationData): string {
   const resource = resourcesHash[resourceId];
 
   if (!resource) throw new Error(`Invalid resource ID: ${resourceId}`);
   return getLinkFromTemplate(resource.template, data);
-};
-
-export function getResourceList(): Resource[] {
-  return resources.map(resource => ({ "id": resource.id, "tags": resource.tags }));
 }
 
-export const parseUrl = function(url: string) {
+export function getResourceList(): Resource[] {
+  return resources.map((resource) => ({ id: resource.id, tags: resource.tags }));
+}
+
+export const parseUrl = function (url: string) {
   let result: LocationData | null = defaultData;
 
   for (const formatIdx in parsers) {

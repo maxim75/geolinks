@@ -40,18 +40,7 @@ jobs:
       - run: npm test
       - run: npm run lint
 
-      # Prints only whether a value exists, never the value itself.
-      - name: Check OIDC token is available
-        run: |
-          echo "npm $(npm -v)"
-          if [ -n "$ACTIONS_ID_TOKEN_REQUEST_URL" ]; then
-            echo "OIDC token request URL: available"
-          else
-            echo "::warning::OIDC token request URL is missing; check id-token: write"
-          fi
-
-      # --loglevel verbose shows why trusted publishing fails, if it does.
-      - run: npm publish --access public --loglevel verbose
+      - run: npm publish --access public
         env:
           # Only needed if trusted publishing is not set up on npmjs.com.
           NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}

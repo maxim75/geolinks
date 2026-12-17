@@ -3,14 +3,19 @@
 exports[`getLink for every resource: nearZero 1`] = `
 {
   "acme mapper": "http://mapper.acme.com/?ll=-0.5,-0.25&z=3&t=M&marker0=-0.5,-0.25,A%20%26%20B%2FC",
+  "acme mapper satellite": "http://mapper.acme.com/?ll=-0.5,-0.25&z=3&t=SL&marker0=-0.5,-0.25,A%20%26%20B%2FC",
+  "acme mapper topo": "http://mapper.acme.com/?ll=-0.5,-0.25&z=3&t=T&marker0=-0.5,-0.25,A%20%26%20B%2FC",
   "apple maps": "https://maps.apple.com/?ll=-0.5,-0.25&q=-0.5,-0.25&z=3",
+  "apple maps satellite": "https://maps.apple.com/?ll=-0.5,-0.25&q=-0.5,-0.25&z=3&t=k",
   "bing": "https://www.bing.com/maps/?v=2&cp=-0.5~-0.25&style=r&lvl=3&sp=Point.-0.5_-0.25_A%20%26%20B%2FC___",
+  "bing aerial": "https://www.bing.com/maps/?v=2&cp=-0.5~-0.25&style=h&lvl=3&sp=Point.-0.5_-0.25_A%20%26%20B%2FC___",
   "commercialrealestate.com.au": "http://www.commercialrealestate.com.au/for-sale/?bb=-0.4550339197040635%2C-0.5449660802959365%2C-0.20503220746831288%2C-0.29496779253168715%2C3",
   "commons": "https://tools.wmflabs.org/wiwosm/osm-on-ol/commons-on-osm.php?zoom=3&lat=-0.5&lon=-0.25",
   "copernicus browser": "https://browser.dataspace.copernicus.eu/?zoom=3&lat=-0.5&lng=-0.25",
   "domain.com.au": "https://www.domain.com.au/sale/?displaymap=1&startloc=-0.4550339197040635,-0.29496779253168715&endloc=-0.5449660802959365,-0.20503220746831288",
   "esri wayback": "https://livingatlas.arcgis.com/wayback/#mapCenter=-0.25,-0.5,3",
   "flickr": "https://www.flickr.com/map/?fLat=-0.5&fLon=-0.25&zl=3",
+  "flickr nearby": "https://www.flickr.com/nearby/-0.5,-0.25",
   "flightradar24": "http://www.flightradar24.com/-0.5,-0.25/3",
   "geo uri": "geo:-0.5,-0.25",
   "geocaching": "https://www.geocaching.com/map/?ll=-0.5,-0.25&z=3",
@@ -23,11 +28,13 @@ exports[`getLink for every resource: nearZero 1`] = `
   "google navigate": "https://www.google.com/maps/dir/?api=1&destination=-0.5,-0.25",
   "google satellite": "https://www.google.com/maps?ll=-0.5,-0.25&q=-0.5,-0.25&hl=de&t=h&z=3",
   "google street view": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=-0.5,-0.25",
+  "google terrain": "https://www.google.com/maps/place/-0.5,-0.25/@-0.5,-0.25,3z/data=!5m1!1e4?hl=de",
   "here wego": "https://wego.here.com/location/?map=-0.5,-0.25,3&msg=A%20%26%20B%2FC",
   "latlon": "-0.5,-0.25",
   "mapillary": "https://www.mapillary.com/app/?lat=-0.5&lng=-0.25&z=3",
   "mapquest": "https://www.mapquest.com/latlng/-0.5,-0.25?zoom=3",
   "mapy.com": "https://mapy.com/en/zakladni?x=-0.25&y=-0.5&z=3&source=coor&id=-0.25,-0.5",
+  "mapy.com aerial": "https://mapy.com/en/letecka?x=-0.25&y=-0.5&z=3&source=coor&id=-0.25,-0.5",
   "marinetraffic": "https://www.marinetraffic.com/en/ais/home/centerx:-0.25/centery:-0.5/zoom:3",
   "openhistoricalmap": "https://www.openhistoricalmap.org/?mlat=-0.5&mlon=-0.25&zoom=3",
   "opentopomap": "https://opentopomap.org/#marker=3/-0.5/-0.25",
@@ -53,14 +60,19 @@ exports[`getLink for every resource: nearZero 1`] = `
 exports[`getLink for every resource: seattleBare 1`] = `
 {
   "acme mapper": "http://mapper.acme.com/?ll=47.6205,-122.3493&z=undefined&t=M&marker0=47.6205,-122.3493,",
+  "acme mapper satellite": "http://mapper.acme.com/?ll=47.6205,-122.3493&z=undefined&t=SL&marker0=47.6205,-122.3493,",
+  "acme mapper topo": "http://mapper.acme.com/?ll=47.6205,-122.3493&z=undefined&t=T&marker0=47.6205,-122.3493,",
   "apple maps": "https://maps.apple.com/?ll=47.6205,-122.3493&q=47.6205,-122.3493&z=undefined",
+  "apple maps satellite": "https://maps.apple.com/?ll=47.6205,-122.3493&q=47.6205,-122.3493&z=undefined&t=k",
   "bing": "https://www.bing.com/maps/?v=2&cp=47.6205~-122.3493&style=r&lvl=undefined&sp=Point.47.6205_-122.3493____",
+  "bing aerial": "https://www.bing.com/maps/?v=2&cp=47.6205~-122.3493&style=h&lvl=undefined&sp=Point.47.6205_-122.3493____",
   "commercialrealestate.com.au": "http://www.commercialrealestate.com.au/for-sale/?bb=47.665466080295936%2C47.575533919704064%2C-122.2825885214481%2C-122.4160114785519%2Cundefined",
   "commons": "https://tools.wmflabs.org/wiwosm/osm-on-ol/commons-on-osm.php?zoom=undefined&lat=47.6205&lon=-122.3493",
   "copernicus browser": "https://browser.dataspace.copernicus.eu/?zoom=undefined&lat=47.6205&lng=-122.3493",
   "domain.com.au": "https://www.domain.com.au/sale/?displaymap=1&startloc=47.665466080295936,-122.4160114785519&endloc=47.575533919704064,-122.2825885214481",
   "esri wayback": "https://livingatlas.arcgis.com/wayback/#mapCenter=-122.3493,47.6205,undefined",
   "flickr": "https://www.flickr.com/map/?fLat=47.6205&fLon=-122.3493&zl=undefined",
+  "flickr nearby": "https://www.flickr.com/nearby/47.6205,-122.3493",
   "flightradar24": "http://www.flightradar24.com/47.6205,-122.3493/undefined",
   "geo uri": "geo:47.6205,-122.3493",
   "geocaching": "https://www.geocaching.com/map/?ll=47.6205,-122.3493&z=undefined",
@@ -73,11 +85,13 @@ exports[`getLink for every resource: seattleBare 1`] = `
   "google navigate": "https://www.google.com/maps/dir/?api=1&destination=47.6205,-122.3493",
   "google satellite": "https://www.google.com/maps?ll=47.6205,-122.3493&q=47.6205,-122.3493&hl=en&t=h&z=undefined",
   "google street view": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=47.6205,-122.3493",
+  "google terrain": "https://www.google.com/maps/place/47.6205,-122.3493/@47.6205,-122.3493,undefinedz/data=!5m1!1e4?hl=en",
   "here wego": "https://wego.here.com/location/?map=47.6205,-122.3493,undefined&msg=",
   "latlon": "47.6205,-122.3493",
   "mapillary": "https://www.mapillary.com/app/?lat=47.6205&lng=-122.3493&z=undefined",
   "mapquest": "https://www.mapquest.com/latlng/47.6205,-122.3493?zoom=undefined",
   "mapy.com": "https://mapy.com/en/zakladni?x=-122.3493&y=47.6205&z=undefined&source=coor&id=-122.3493,47.6205",
+  "mapy.com aerial": "https://mapy.com/en/letecka?x=-122.3493&y=47.6205&z=undefined&source=coor&id=-122.3493,47.6205",
   "marinetraffic": "https://www.marinetraffic.com/en/ais/home/centerx:-122.3493/centery:47.6205/zoom:undefined",
   "openhistoricalmap": "https://www.openhistoricalmap.org/?mlat=47.6205&mlon=-122.3493&zoom=undefined",
   "opentopomap": "https://opentopomap.org/#marker=undefined/47.6205/-122.3493",
@@ -103,14 +117,19 @@ exports[`getLink for every resource: seattleBare 1`] = `
 exports[`getLink for every resource: sydneyFull 1`] = `
 {
   "acme mapper": "http://mapper.acme.com/?ll=-33.8568,151.2153&z=15&t=M&marker0=-33.8568,151.2153,Sydney%20Opera%20House",
+  "acme mapper satellite": "http://mapper.acme.com/?ll=-33.8568,151.2153&z=15&t=SL&marker0=-33.8568,151.2153,Sydney%20Opera%20House",
+  "acme mapper topo": "http://mapper.acme.com/?ll=-33.8568,151.2153&z=15&t=T&marker0=-33.8568,151.2153,Sydney%20Opera%20House",
   "apple maps": "https://maps.apple.com/?ll=-33.8568,151.2153&q=-33.8568,151.2153&z=15",
+  "apple maps satellite": "https://maps.apple.com/?ll=-33.8568,151.2153&q=-33.8568,151.2153&z=15&t=k",
   "bing": "https://www.bing.com/maps/?v=2&cp=-33.8568~151.2153&style=r&lvl=15&sp=Point.-33.8568_151.2153_Sydney%20Opera%20House___",
+  "bing aerial": "https://www.bing.com/maps/?v=2&cp=-33.8568~151.2153&style=h&lvl=15&sp=Point.-33.8568_151.2153_Sydney%20Opera%20House___",
   "commercialrealestate.com.au": "http://www.commercialrealestate.com.au/for-sale/?bb=-33.811833919704064%2C-33.901766080295936%2C151.26944777964064%2C151.16115222035938%2C15",
   "commons": "https://tools.wmflabs.org/wiwosm/osm-on-ol/commons-on-osm.php?zoom=15&lat=-33.8568&lon=151.2153",
   "copernicus browser": "https://browser.dataspace.copernicus.eu/?zoom=15&lat=-33.8568&lng=151.2153",
   "domain.com.au": "https://www.domain.com.au/sale/?displaymap=1&startloc=-33.811833919704064,151.16115222035938&endloc=-33.901766080295936,151.26944777964064",
   "esri wayback": "https://livingatlas.arcgis.com/wayback/#mapCenter=151.2153,-33.8568,15",
   "flickr": "https://www.flickr.com/map/?fLat=-33.8568&fLon=151.2153&zl=15",
+  "flickr nearby": "https://www.flickr.com/nearby/-33.8568,151.2153",
   "flightradar24": "http://www.flightradar24.com/-33.8568,151.2153/15",
   "geo uri": "geo:-33.8568,151.2153",
   "geocaching": "https://www.geocaching.com/map/?ll=-33.8568,151.2153&z=15",
@@ -123,11 +142,13 @@ exports[`getLink for every resource: sydneyFull 1`] = `
   "google navigate": "https://www.google.com/maps/dir/?api=1&destination=-33.8568,151.2153",
   "google satellite": "https://www.google.com/maps?ll=-33.8568,151.2153&q=-33.8568,151.2153&hl=en&t=h&z=15",
   "google street view": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=-33.8568,151.2153",
+  "google terrain": "https://www.google.com/maps/place/-33.8568,151.2153/@-33.8568,151.2153,15z/data=!5m1!1e4?hl=en",
   "here wego": "https://wego.here.com/location/?map=-33.8568,151.2153,15&msg=Sydney%20Opera%20House",
   "latlon": "-33.8568,151.2153",
   "mapillary": "https://www.mapillary.com/app/?lat=-33.8568&lng=151.2153&z=15",
   "mapquest": "https://www.mapquest.com/latlng/-33.8568,151.2153?zoom=15",
   "mapy.com": "https://mapy.com/en/zakladni?x=151.2153&y=-33.8568&z=15&source=coor&id=151.2153,-33.8568",
+  "mapy.com aerial": "https://mapy.com/en/letecka?x=151.2153&y=-33.8568&z=15&source=coor&id=151.2153,-33.8568",
   "marinetraffic": "https://www.marinetraffic.com/en/ais/home/centerx:151.2153/centery:-33.8568/zoom:15",
   "openhistoricalmap": "https://www.openhistoricalmap.org/?mlat=-33.8568&mlon=151.2153&zoom=15",
   "opentopomap": "https://opentopomap.org/#marker=15/-33.8568/151.2153",
@@ -157,12 +178,24 @@ exports[`getResourceList 1`] = `
     "tags": undefined,
   },
   {
+    "id": "bing aerial",
+    "tags": [
+      "satellite",
+    ],
+  },
+  {
     "id": "google",
     "tags": undefined,
   },
   {
     "id": "google navigate",
     "tags": undefined,
+  },
+  {
+    "id": "google terrain",
+    "tags": [
+      "topo",
+    ],
   },
   {
     "id": "google satellite",
@@ -197,6 +230,12 @@ exports[`getResourceList 1`] = `
     "tags": [],
   },
   {
+    "id": "apple maps satellite",
+    "tags": [
+      "satellite",
+    ],
+  },
+  {
     "id": "here wego",
     "tags": [],
   },
@@ -207,6 +246,12 @@ exports[`getResourceList 1`] = `
   {
     "id": "mapy.com",
     "tags": [],
+  },
+  {
+    "id": "mapy.com aerial",
+    "tags": [
+      "satellite",
+    ],
   },
   {
     "id": "yandex",
@@ -223,6 +268,18 @@ exports[`getResourceList 1`] = `
     "tags": undefined,
   },
   {
+    "id": "acme mapper satellite",
+    "tags": [
+      "satellite",
+    ],
+  },
+  {
+    "id": "acme mapper topo",
+    "tags": [
+      "topo",
+    ],
+  },
+  {
     "id": "wikidata",
     "tags": undefined,
   },
@@ -234,6 +291,12 @@ exports[`getResourceList 1`] = `
   },
   {
     "id": "flickr",
+    "tags": [
+      "photo",
+    ],
+  },
+  {
+    "id": "flickr nearby",
     "tags": [
       "photo",
     ],

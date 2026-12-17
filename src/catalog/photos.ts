@@ -13,3 +13,9 @@ export const mapillary: ResourceTemplate = {
   template: 'https://www.mapillary.com/app/?lat={latdegdec}&lng={londegdec}&z={osmzoom}',
   tags: ['photo'],
 };
+
+export const flickrNearby: ResourceTemplate = {
+  id: 'flickr nearby',
+  template: 'https://www.flickr.com/nearby/{latdegdec},{londegdec}',
+  tags: ['photo'],
+};

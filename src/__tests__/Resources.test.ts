@@ -21,3 +21,15 @@ test('get osm template', () => {
 test.each(['arctic.io', 'fotki.yandex.ru'])('dead service %s is not listed', (id) => {
   expect(resourcesHash[id]).toBeUndefined();
 });
+
+test.each([
+  ['bing aerial', 'satellite'],
+  ['apple maps satellite', 'satellite'],
+  ['mapy.com aerial', 'satellite'],
+  ['acme mapper satellite', 'satellite'],
+  ['google terrain', 'topo'],
+  ['acme mapper topo', 'topo'],
+  ['flickr nearby', 'photo'],
+])('variant %s is tagged %s', (id, tag) => {
+  expect(resourcesHash[id].tags).toContain(tag);
+});

@@ -29,6 +29,27 @@ export const resources: ResourceTemplate[] = [
     template: 'https://www.google.com/maps/dir/?api=1&destination={latdegdec},{londegdec}',
   },
   {
+    id: 'google satellite',
+    template:
+      'https://www.google.com/maps?ll={latdegdec},{londegdec}&q={latdegdec},{londegdec}&hl={language}&t=h&z={osmzoom}',
+    tags: ['satellite'],
+  },
+  {
+    id: 'google street view',
+    template: 'https://www.google.com/maps/@?api=1&map_action=pano&viewpoint={latdegdec},{londegdec}',
+    tags: ['photo'],
+  },
+  {
+    id: 'esri wayback',
+    template: 'https://livingatlas.arcgis.com/wayback/#mapCenter={londegdec},{latdegdec},{osmzoom}',
+    tags: ['satellite'],
+  },
+  {
+    id: 'copernicus browser',
+    template: 'https://browser.dataspace.copernicus.eu/?zoom={osmzoom}&lat={latdegdec}&lng={londegdec}',
+    tags: ['satellite'],
+  },
+  {
     id: 'osm',
     template: 'https://www.openstreetmap.org/?mlat={latdegdec}&mlon={londegdec}&zoom={osmzoom}&layers=M',
   },

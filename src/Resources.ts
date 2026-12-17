@@ -109,8 +109,7 @@ export const resources: ResourceTemplate[] = [
 
   {
     id: 'domain.com.au',
-    template:
-      'http://www.domain.com.au/search/buy/?mode=buy&displmap=1&startloc={bbSouth}%2c{bbWest}&endloc={bbNorth}%2c{bbEast}',
+    template: 'https://www.domain.com.au/sale/?displaymap=1&startloc={bbNorth},{bbWest}&endloc={bbSouth},{bbEast}',
     tags: ['real estate', 'country-au'],
   },
 

@@ -1,3 +1,4 @@
+import { getLink } from '../Geolinks';
 import { resources, resourcesHash } from '../Resources';
 
 test('resource ids are unique', () => {
@@ -20,6 +21,17 @@ test('get osm template', () => {
 
 test.each(['arctic.io', 'fotki.yandex.ru'])('dead service %s is not listed', (id) => {
   expect(resourcesHash[id]).toBeUndefined();
+});
+
+test.each(resources.map((r) => r.id))('%s link has no unfilled placeholder', (id) => {
+  const link = getLink(id, { lat: -33.8568, lng: 151.2153, zoom: 15, title: 'Sydney Opera House', language: 'en' });
+  expect(link).not.toMatch(/\{[^}\s]+\}/);
+});
+
+test('yandex link centres on the point with a marker', () => {
+  expect(getLink('yandex', { lat: -33.8568, lng: 151.2153, zoom: 15 })).toBe(
+    'https://maps.yandex.ru/?ll=151.2153,-33.8568&l=map&pt=151.2153,-33.8568&z=15',
+  );
 });
 
 test.each([

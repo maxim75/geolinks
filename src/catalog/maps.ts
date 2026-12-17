@@ -51,8 +51,7 @@ export const mapyCom: ResourceTemplate = {
 
 export const yandex: ResourceTemplate = {
   id: 'yandex',
-  template:
-    'https://maps.yandex.ru/?ll={londegdec},{latdegdec}&spn={span},{span}&l=map&pt={londegdec},{latdegdec}&z={osmzoom}',
+  template: 'https://maps.yandex.ru/?ll={londegdec},{latdegdec}&l=map&pt={londegdec},{latdegdec}&z={osmzoom}',
 };
 
 export const visicom: ResourceTemplate = {

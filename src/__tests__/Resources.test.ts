@@ -33,3 +33,15 @@ test('yandex link centres on the point with a marker', () => {
     'https://maps.yandex.ru/?ll=151.2153,-33.8568&l=map&pt=151.2153,-33.8568&z=15',
   );
 });
+
+test.each([
+  ['bing aerial', 'satellite'],
+  ['apple maps satellite', 'satellite'],
+  ['mapy.com aerial', 'satellite'],
+  ['acme mapper satellite', 'satellite'],
+  ['google terrain', 'topo'],
+  ['acme mapper topo', 'topo'],
+  ['flickr nearby', 'photo'],
+])('variant %s is tagged %s', (id, tag) => {
+  expect(resourcesHash[id].tags).toContain(tag);
+});

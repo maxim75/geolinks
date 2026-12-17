@@ -85,3 +85,17 @@ export const geonamesGoogle: ResourceTemplate = {
   template: 'http://www.geonames.org/maps/google_{latdegdec}_{londegdec}.html',
   tags: [],
 };
+
+export const googleTerrain: ResourceTemplate = {
+  id: 'google terrain',
+  template:
+    'https://www.google.com/maps/place/{latdegdec},{londegdec}/@{latdegdec},{londegdec},{osmzoom}z/data=!5m1!1e4?hl={language}',
+  tags: ['topo'],
+};
+
+export const acmeMapperTopo: ResourceTemplate = {
+  id: 'acme mapper topo',
+  template:
+    'http://mapper.acme.com/?ll={latdegdec},{londegdec}&z={osmzoom}&t=T&marker0={latdegdec},{londegdec},{titlee}',
+  tags: ['topo'],
+};

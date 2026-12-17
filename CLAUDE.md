@@ -20,16 +20,21 @@ npm run format         # prettier: 120 cols, single quotes, trailing commas
 
 ## Architecture
 
-Two source files in `src/`:
+`src/` is split into small modules:
 
-- `Resources.ts` — the data: `resources`, an ordered array of `{id, template, tags?}`, plus `resourcesHash` (id → resource). Adding a service means adding an entry here. Templates are URLs with `{placeholder}` fields.
-- `Geolinks.ts` — the public API (`getLink`, `getResourceList`, `parseUrl`):
-  - `getLink(resourceId, data)` looks up the template and replaces each `{...}` field via the `converters` map (decimal degrees, DMS parts, N/S/E/W, OSM zoom, URL-encoded title, language, bounding box). A placeholder without a converter is left in the URL as-is (e.g. `{span}` in the Yandex template).
-  - `getLink` does **not** apply `defaultData`; a missing `zoom` renders as `undefined` in the URL, and an existing test asserts exactly that.
-  - `parseUrl(url)` tries the regexes in `parsers` in order (geohack, Google Maps `@lat,lng,zoomz`, plain `lat,lng`) and fills gaps from `defaultData`.
-  - `getResourceList()` returns `{id, tags}` in array order; a test asserts the first entry is `bing`, so reordering `resources` affects it.
+- `Geolinks.ts` — the package entry point (`main`). It exports `getLink`, `getResourceList` and `parseUrl` (backed by `defaultGeolinks.ts`), plus everything needed to extend the library. `Resources.ts` re-exports `resources` and `resourcesHash` for code importing `geolinks/lib/Resources`. Keep both files thin.
+- `catalog/` — the built-in resources (`{id, template, tags?}`), one file per category (`maps`, `imagery`, `osm`, `wikimedia`, `photos`, `transport`, `realEstate`, `weather`, `tools`, `geoformats`). `catalog/index.ts` lists them in `defaultResources`, and that order is what `getResourceList()` returns. A test asserts `bing` is first. **Adding a service:** define it in its category file and add it to the list in `catalog/index.ts`.
+- `createGeolinks.ts` — `createGeolinks({resources?, converters?, parsers?})` builds an independent instance. Each option replaces its default, so callers spread the exported defaults (`[...defaultResources, mine]`). `getLink` looks ids up with `hasOwnProperty`, and `resourcesHash` keeps the last entry for a repeated id; a test asserts that ids are unique.
+- `template.ts` — `fillTemplate` replaces each `{name}` using the converter of that name. A placeholder without a converter is left in the URL as-is (e.g. `{span}` in the Yandex template).
+- `converters.ts` — the built-in placeholders, keyed **without** braces: decimal degrees, DMS parts, N/S/E/W, zoom, title, language, bounding box. The DMS and bounding-box maths lives in `geo/`.
+- `parsers/` — one file per URL parser, with `defaultParsers` tried in order (geohack, Google Maps `@lat,lng,zoomz`, plain `lat,lng`). `parseUrl` fills gaps from `defaultLocation`.
+- `types.ts` — the shared interfaces.
 
-`resourcesHash` is built with a reduce, so a duplicate `id` silently overrides the earlier one (`geolocator` currently appears twice).
+`getLink` does **not** apply `defaultLocation`: a missing `zoom` renders as `undefined` in the URL, and a test asserts exactly that.
+
+`src/__tests__/Golden.test.ts` snapshots every resource's link at three points, plus `getResourceList()` and `parseUrl` results. A refactor must leave the snapshot unchanged. A deliberate change to a resource updates it with `npm test -- -u`; review the snapshot diff before committing it.
+
+macOS checkouts are case-insensitive, so a folder can't be named `resources/` next to `Resources.ts`; that is why the folder is `catalog/`.
 
 ## Legacy files
 

@@ -145,6 +145,11 @@ export const resources: ResourceTemplate[] = [
     template: 'https://www.marinetraffic.com/en/ais/home/centerx:{londegdec}/centery:{latdegdec}/zoom:{osmzoom}',
     tags: ['transport'],
   },
+  {
+    id: 'windy',
+    template: 'https://www.windy.com/?{latdegdec},{londegdec},{osmzoom}',
+    tags: ['weather'],
+  },
 
   {
     id: 'latlon',
@@ -195,6 +200,16 @@ export const resources: ResourceTemplate[] = [
   {
     id: 'wikishootme',
     template: 'https://tools.wmflabs.org/wikishootme/index.html#lat={latdegdec}&lng={londegdec}&zoom={osmzoom}',
+  },
+  {
+    id: 'wikimap',
+    template: 'https://wikimap.toolforge.org/?lat={latdegdec}&lon={londegdec}&zoom={osmzoom}&lang={language}',
+    tags: ['photo'],
+  },
+  {
+    id: 'wikipedia nearby',
+    template: 'https://{language}.wikipedia.org/w/index.php?search=nearcoord%3A2km%2C{latdegdec}%2C{londegdec}&ns0=1',
+    tags: [],
   },
   {
     id: 'geolocator',

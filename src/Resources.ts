@@ -160,6 +160,16 @@ export const resources: ResourceTemplate[] = [
       'http://tools.geofabrik.de/osmi/?view=highways&lon={londegdec}&lat={latdegdec}&zoom={osmzoom}&overlays=name_missing_major,name_missing_minor',
     tags: ['osm'],
   },
+  {
+    id: 'opentopomap',
+    template: 'https://opentopomap.org/#marker={osmzoom}/{latdegdec}/{londegdec}',
+    tags: ['osm'],
+  },
+  {
+    id: 'openhistoricalmap',
+    template: 'https://www.openhistoricalmap.org/?mlat={latdegdec}&mlon={londegdec}&zoom={osmzoom}',
+    tags: ['osm'],
+  },
 
   {
     id: 'geohack',

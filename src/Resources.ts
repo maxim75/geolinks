@@ -188,11 +188,6 @@ export const resources: ResourceTemplate[] = [
     tags: [],
   },
   {
-    id: 'geolocator',
-    template: 'http://tools.freeside.sk/geolocator/geolocator.html?params={latdegdec}_{londegdec}',
-    tags: [],
-  },
-  {
     id: 'geolinks',
     template: 'http://geolinks.kozlenko.info/?q={latdegdec},{londegdec}',
     tags: [],

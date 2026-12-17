@@ -45,3 +45,34 @@ test.each([
 ])('variant %s is tagged %s', (id, tag) => {
   expect(resourcesHash[id].tags).toContain(tag);
 });
+
+test.each([
+  ['amap austria', 'at'],
+  ['amap', 'cn'],
+  ['baidu maps', 'cn'],
+  ['ikatastr', 'cz'],
+  ['findvej', 'dk'],
+  ['maanmittauslaitos', 'fi'],
+  ['geoportail', 'fr'],
+  ['os maps', 'gb'],
+  ['mappls', 'in'],
+  ['balad', 'ir'],
+  ['palestine open maps', 'ps'],
+  ['gsi maps', 'jp'],
+  ['yahoo japan map', 'jp'],
+  ['kakao map', 'kr'],
+  ['za aerial', 'za'],
+  ['za topo', 'za'],
+  ['eswatini topo', 'sz'],
+  ['malawi topo', 'mw'],
+  ['namibia topo', 'na'],
+  ['zimbabwe topo', 'zw'],
+])('regional resource %s is tagged %s', (id, country) => {
+  expect(resourcesHash[id].tags).toContain(country);
+});
+
+test('baidu and amap are told the point is WGS-84', () => {
+  const location = { lat: 39.9163, lng: 116.3972, title: 'Forbidden City' };
+  expect(getLink('baidu maps', location)).toContain('coord_type=wgs84');
+  expect(getLink('amap', location)).toContain('coordinate=wgs84');
+});

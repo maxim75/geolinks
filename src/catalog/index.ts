@@ -9,6 +9,7 @@ import * as realEstate from './realEstate';
 import * as weather from './weather';
 import * as tools from './tools';
 import * as geoformats from './geoformats';
+import * as regional from './regional';
 
 /**
  * The built-in resources, in the order getResourceList() returns them.
@@ -67,4 +68,24 @@ export const defaultResources: ResourceTemplate[] = [
   wikimedia.wikimap,
   wikimedia.wikipediaNearby,
   tools.geolocator,
+  maps.amap,
+  maps.baiduMaps,
+  maps.kakaoMap,
+  regional.amapAustria,
+  regional.ikatastr,
+  regional.findvej,
+  regional.maanmittauslaitos,
+  regional.geoportail,
+  regional.osMaps,
+  regional.mappls,
+  regional.balad,
+  regional.palestineOpenMaps,
+  regional.gsiMaps,
+  regional.yahooJapanMap,
+  regional.zaAerial,
+  regional.zaTopo,
+  regional.eswatiniTopo,
+  regional.malawiTopo,
+  regional.namibiaTopo,
+  regional.zimbabweTopo,
 ];

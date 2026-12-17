@@ -99,3 +99,23 @@ export const acmeMapperTopo: ResourceTemplate = {
     'http://mapper.acme.com/?ll={latdegdec},{londegdec}&z={osmzoom}&t=T&marker0={latdegdec},{londegdec},{titlee}',
   tags: ['topo'],
 };
+
+// China's and Korea's main maps. Amap and Baidu convert WGS-84 to their own datums when told to.
+export const amap: ResourceTemplate = {
+  id: 'amap',
+  template: 'https://uri.amap.com/marker?position={londegdec},{latdegdec}&name={titlee}&coordinate=wgs84&src=geolinks',
+  tags: ['cn'],
+};
+
+export const baiduMaps: ResourceTemplate = {
+  id: 'baidu maps',
+  template:
+    'https://api.map.baidu.com/marker?location={latdegdec},{londegdec}&title={titlee}&content={titlee}&output=html&coord_type=wgs84&src=geolinks',
+  tags: ['cn'],
+};
+
+export const kakaoMap: ResourceTemplate = {
+  id: 'kakao map',
+  template: 'https://map.kakao.com/link/map/{titlee},{latdegdec},{londegdec}',
+  tags: ['kr'],
+};

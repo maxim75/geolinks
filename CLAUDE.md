@@ -35,6 +35,10 @@ Two source files in `src/`:
 
 `dist/` (browser bundle) and `Tests/` (QUnit + jQuery runner) are from the 2015 JavaScript version. They are not built or run by any script, and `dist/` is in `.gitignore` even though old copies are tracked. `.travis.yml` is likewise obsolete. Current code and tests live only in `src/`.
 
+## CI
+
+`.github/workflows/ci.yml` runs build, tests and lint on Node.js 24 and 26 for every pull request and push to `master`.
+
 ## Releasing
 
 The npm package ships only `lib/` (`files` in package.json). Releases go through `.github/workflows/publish.yml`, which runs on a pushed version tag (`v1.2.3` or `1.2.3`), checks the tag matches `package.json`, then builds, tests, lints and runs `npm publish`. The usual flow is `npm version patch|minor|major`: its `preversion` lints, `version` formats `src/`, and `postversion` pushes the commit and tag. `master` is branch-protected (PR required, admin bypass allowed, no force pushes).

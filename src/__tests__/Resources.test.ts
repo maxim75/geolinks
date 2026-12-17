@@ -1,5 +1,7 @@
 import { getLink } from '../Geolinks';
 import { resources, resourcesHash } from '../Resources';
+import * as regional from '../catalog/regional';
+import { ResourceTemplate } from '../types';
 
 test('resource ids are unique', () => {
   const ids = resources.map((r) => r.id);
@@ -76,3 +78,10 @@ test('baidu and amap are told the point is WGS-84', () => {
   expect(getLink('baidu maps', location)).toContain('coord_type=wgs84');
   expect(getLink('amap', location)).toContain('coordinate=wgs84');
 });
+
+test.each(Object.keys(regional).map((name) => (regional as { [name: string]: ResourceTemplate })[name].id))(
+  'regional resource %s has a country code tag',
+  (id) => {
+    expect(resourcesHash[id].tags!.some((tag) => /^[a-z]{2}$/.test(tag))).toBe(true);
+  },
+);

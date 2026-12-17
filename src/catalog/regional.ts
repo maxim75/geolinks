@@ -109,3 +109,152 @@ export const zimbabweTopo: ResourceTemplate = {
   template: 'https://zimbabwe-topo.openstreetmap.org.za/#zoom={osmzoom}&lat={latdegdec}&lon={londegdec}',
   tags: ['topo', 'zw'],
 };
+
+export const gomapAz: ResourceTemplate = {
+  id: 'gomap.az',
+  template: 'https://gomap.az/maps/en/@/map;lt={latdegdec};ln={londegdec};z={osmzoom}',
+  tags: ['az'],
+};
+
+export const amudAnan: ResourceTemplate = {
+  id: 'amud anan',
+  template: 'https://amudanan.co.il/?lon={londegdec}&lat={latdegdec}',
+  tags: ['il', 'ps'],
+};
+
+export const agri: ResourceTemplate = {
+  id: 'agri',
+  template: 'https://agri.openstreetmap.org/?zoom={osmzoom}&lat={latdegdec}&lon={londegdec}',
+  tags: ['satellite', 'au'],
+};
+
+// Fixed zoom on its own scale.
+export const topoquest: ResourceTemplate = {
+  id: 'topoquest',
+  template: 'https://www.topoquest.com/map.php?lat={latdegdec}&lon={londegdec}&datum=nad83&zoom=8&map=50k',
+  tags: ['topo', 'us', 'ca'],
+};
+
+export const mapitUk: ResourceTemplate = {
+  id: 'mapit uk',
+  template: 'https://mapit.mysociety.org/point/4326/{londegdec},{latdegdec}.html',
+  tags: ['gb'],
+};
+
+// Fixed zoom on its own scale.
+export const jaIs: ResourceTemplate = {
+  id: 'ja.is',
+  template: 'https://en.ja.is/kort#lat={latdegdec}&lon={londegdec}&z=6&mark=1',
+  tags: ['is'],
+};
+
+// Fixed zoom on its own scale.
+export const govmap: ResourceTemplate = {
+  id: 'govmap',
+  template: 'https://www.govmap.gov.il/?c={londegdec},{latdegdec}&z=5&b=0&lang=en',
+  tags: ['il'],
+};
+
+export const geomapnavi: ResourceTemplate = {
+  id: 'geomapnavi',
+  template: 'https://gbank.gsj.jp/geonavi/geonavi.php#{osmzoom},{latdegdec},{londegdec}',
+  tags: ['geology', 'jp'],
+};
+
+export const gsi3d: ResourceTemplate = {
+  id: 'gsi 3d',
+  template: 'https://cyberjapandata.gsi.go.jp/3d/site/index.html?did=std&lat={latdegdec}&lon={londegdec}&z={osmzoom}',
+  tags: ['topo', 'jp'],
+};
+
+export const kart1881Kart: ResourceTemplate = {
+  id: '1881 kart',
+  template: 'https://kart.1881.no/?lat={latdegdec}&lon={londegdec}&z={osmzoom}&v=0&r=&o=&layer=',
+  tags: ['no'],
+};
+
+export const finnKart: ResourceTemplate = {
+  id: 'finn kart',
+  template: 'https://kart.finn.no/?lng={londegdec}&lat={latdegdec}&zoom={osmzoom}&mapType=normap',
+  tags: ['no'],
+};
+
+export const utNo: ResourceTemplate = {
+  id: 'ut.no',
+  template: 'https://ut.no/kart#{osmzoom}/{latdegdec}/{londegdec}',
+  tags: ['outdoor', 'no'],
+};
+
+export const targeo: ResourceTemplate = {
+  id: 'targeo',
+  template: 'https://mapa.targeo.pl/{titlee},{londegdec},{latdegdec}',
+  tags: ['pl'],
+};
+
+export const bazakolejowa: ResourceTemplate = {
+  id: 'bazakolejowa',
+  template: 'https://www.bazakolejowa.pl/index.php?dzial=mapa#{osmzoom}/{latdegdec}/{londegdec}',
+  tags: ['pl'],
+};
+
+export const ump: ResourceTemplate = {
+  id: 'ump',
+  template:
+    'https://mapa.ump.waw.pl/ump-www/?zoom={osmzoom}&lat={latdegdec}&lon={londegdec}&mlat={latdegdec}&mlon={londegdec}',
+  tags: ['pl'],
+};
+
+export const navitel: ResourceTemplate = {
+  id: 'navitel',
+  template: 'https://maps.navitel.su/api/map.html?zoom={osmzoom}&lat={latdegdec}&lon={londegdec}&layers=BF',
+  tags: ['ru'],
+};
+
+export const gothere: ResourceTemplate = {
+  id: 'gothere',
+  template: 'https://gothere.sg/maps#q:@{latdegdec}%2C%20{londegdec}:',
+  tags: ['sg'],
+};
+
+export const taiwanMapService: ResourceTemplate = {
+  id: 'taiwan map service',
+  template: 'https://maps.nlsc.gov.tw/T09E/mapshow.action?lat={latdegdec}&lon={londegdec}',
+  tags: ['tw'],
+};
+
+export const longdoMap: ResourceTemplate = {
+  id: 'longdo map',
+  template: 'https://map.longdo.com/?locale=en&search={latdegdec},{londegdec}',
+  tags: ['th'],
+};
+
+export const caltopo: ResourceTemplate = {
+  id: 'caltopo',
+  template: 'https://caltopo.com/map.html#ll={latdegdec},{londegdec}&z={osmzoom}&b=t',
+  tags: ['topo', 'us'],
+};
+
+export const historicAerials: ResourceTemplate = {
+  id: 'historic aerials',
+  template: 'https://www.historicaerials.com/?layer=map&zoom={osmzoom}&lat={latdegdec}&lon={londegdec}',
+  tags: ['satellite', 'us'],
+};
+
+export const nwsForecast: ResourceTemplate = {
+  id: 'nws forecast',
+  template: 'https://forecast.weather.gov/MapClick.php?lat={latdegdec}&lon={londegdec}',
+  tags: ['weather', 'us'],
+};
+
+export const usgsTopoview: ResourceTemplate = {
+  id: 'usgs topoview',
+  template: 'https://ngmdb.usgs.gov/topoview/viewer/#{osmzoom}/{latdegdec}/{londegdec}',
+  tags: ['topo', 'us'],
+};
+
+export const weatherusa: ResourceTemplate = {
+  id: 'weatherusa',
+  template:
+    'https://www.weatherusa.net/weathernet/live/?q={latdegdec},{londegdec}&zoom={osmzoom}&layers=obs-t,radar,alerts',
+  tags: ['weather', 'us'],
+};

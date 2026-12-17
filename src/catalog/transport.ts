@@ -19,3 +19,10 @@ export const marinetraffic: ResourceTemplate = {
   template: 'https://www.marinetraffic.com/en/ais/home/centerx:{londegdec}/centery:{latdegdec}/zoom:{osmzoom}',
   tags: ['transport'],
 };
+
+// Fixed zoom on its own scale.
+export const skyvector: ResourceTemplate = {
+  id: 'skyvector',
+  template: 'https://skyvector.com/?ll={latdegdec},{londegdec}&zoom=2',
+  tags: ['transport'],
+};

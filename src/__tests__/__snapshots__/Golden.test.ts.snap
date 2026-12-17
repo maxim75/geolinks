@@ -1,0 +1,419 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`getLink for every resource: nearZero 1`] = `
+{
+  "acme mapper": "http://mapper.acme.com/?ll=-0.5,-0.25&z=3&t=M&marker0=-0.5,-0.25,A%20%26%20B%2FC",
+  "apple maps": "https://maps.apple.com/?ll=-0.5,-0.25&q=-0.5,-0.25&z=3",
+  "bing": "https://www.bing.com/maps/?v=2&cp=-0.5~-0.25&style=r&lvl=3&sp=Point.-0.5_-0.25_A%20%26%20B%2FC___",
+  "commercialrealestate.com.au": "http://www.commercialrealestate.com.au/for-sale/?bb=-0.4550339197040635%2C-0.5449660802959365%2C-0.20503220746831288%2C-0.29496779253168715%2C3",
+  "commons": "https://tools.wmflabs.org/wiwosm/osm-on-ol/commons-on-osm.php?zoom=3&lat=-0.5&lon=-0.25",
+  "copernicus browser": "https://browser.dataspace.copernicus.eu/?zoom=3&lat=-0.5&lng=-0.25",
+  "domain.com.au": "https://www.domain.com.au/sale/?displaymap=1&startloc=-0.4550339197040635,-0.29496779253168715&endloc=-0.5449660802959365,-0.20503220746831288",
+  "esri wayback": "https://livingatlas.arcgis.com/wayback/#mapCenter=-0.25,-0.5,3",
+  "flickr": "https://www.flickr.com/map/?fLat=-0.5&fLon=-0.25&zl=3",
+  "flightradar24": "http://www.flightradar24.com/-0.5,-0.25/3",
+  "geo uri": "geo:-0.5,-0.25",
+  "geocaching": "https://www.geocaching.com/map/?ll=-0.5,-0.25&z=3",
+  "geohack": "https://tools.wmflabs.org/geohack/geohack.php?pagename=Test&params=0_30_0.0000_S_0_15_0.0000_W",
+  "geojson": "{ "type": "Point", "coordinates": [ -0.25, -0.5 ] }",
+  "geolinks": "http://geolinks.kozlenko.info/?q=-0.5,-0.25",
+  "geolocator": "https://tools.freeside.sk/geolocator/geolocator.html?-0.5,-0.25",
+  "geonames google": "http://www.geonames.org/maps/google_-0.5_-0.25.html",
+  "google": "https://www.google.com/maps?ll=-0.5,-0.25&q=-0.5,-0.25&hl=de&t=m&z=3",
+  "google navigate": "https://www.google.com/maps/dir/?api=1&destination=-0.5,-0.25",
+  "google satellite": "https://www.google.com/maps?ll=-0.5,-0.25&q=-0.5,-0.25&hl=de&t=h&z=3",
+  "google street view": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=-0.5,-0.25",
+  "here wego": "https://wego.here.com/location/?map=-0.5,-0.25,3&msg=A%20%26%20B%2FC",
+  "latlon": "-0.5,-0.25",
+  "mapillary": "https://www.mapillary.com/app/?lat=-0.5&lng=-0.25&z=3",
+  "mapquest": "https://www.mapquest.com/latlng/-0.5,-0.25?zoom=3",
+  "mapy.com": "https://mapy.com/en/zakladni?x=-0.25&y=-0.5&z=3&source=coor&id=-0.25,-0.5",
+  "marinetraffic": "https://www.marinetraffic.com/en/ais/home/centerx:-0.25/centery:-0.5/zoom:3",
+  "openhistoricalmap": "https://www.openhistoricalmap.org/?mlat=-0.5&mlon=-0.25&zoom=3",
+  "opentopomap": "https://opentopomap.org/#marker=3/-0.5/-0.25",
+  "osm": "https://www.openstreetmap.org/?mlat=-0.5&mlon=-0.25&zoom=3&layers=M",
+  "osm missing streets": "http://tools.geofabrik.de/osmi/?view=highways&lon=-0.25&lat=-0.5&zoom=3&overlays=name_missing_major,name_missing_minor",
+  "street-directory.com.au": "http://www.street-directory.com.au/sd_new/genmap.cgi?x=-0.25&y=-0.5&sizex=800&sizey=800&level=5&star=6",
+  "visicom": "http://maps.visicom.ua/#lng=-0.25;lat=-0.5;z=6;map=ukraine_en;lngm=-0.25;latm=-0.5;",
+  "waze": "https://www.waze.com/livemap/?zoom=3&lat=-0.5&lon=-0.25",
+  "wikidata": "https://tools.wmflabs.org/wikidata-todo/around.html?lat=-0.5&lon=-0.25&radius=15&lang=en",
+  "wikimap": "https://wikimap.toolforge.org/?lat=-0.5&lon=-0.25&zoom=3&lang=de",
+  "wikimapia": "http://wikimapia.org/#lang=en&lat=-0.5&lon=-0.25&z=3",
+  "wikimedia commons location": "{{Location dec|-0.5|-0.25}}",
+  "wikipedia nearby": "https://de.wikipedia.org/w/index.php?search=nearcoord%3A2km%2C-0.5%2C-0.25&ns0=1",
+  "wikipedia template": "{{Coord |-0.5|-0.25display=title} }",
+  "wikishootme": "https://tools.wmflabs.org/wikishootme/index.html#lat=-0.5&lng=-0.25&zoom=3",
+  "windy": "https://www.windy.com/?-0.5,-0.25,3",
+  "wkt": "POINT(-0.25 -0.5)",
+  "yandex": "https://maps.yandex.ru/?ll=-0.25,-0.5&spn={span},{span}&l=map&pt=-0.25,-0.5&z=3",
+  "zillow": "http://www.zillow.com/homes/for_sale/featured_sort/-0.4550339197040635,-0.20503220746831288,-0.5449660802959365,-0.29496779253168715_rect/",
+}
+`;
+
+exports[`getLink for every resource: seattleBare 1`] = `
+{
+  "acme mapper": "http://mapper.acme.com/?ll=47.6205,-122.3493&z=undefined&t=M&marker0=47.6205,-122.3493,",
+  "apple maps": "https://maps.apple.com/?ll=47.6205,-122.3493&q=47.6205,-122.3493&z=undefined",
+  "bing": "https://www.bing.com/maps/?v=2&cp=47.6205~-122.3493&style=r&lvl=undefined&sp=Point.47.6205_-122.3493____",
+  "commercialrealestate.com.au": "http://www.commercialrealestate.com.au/for-sale/?bb=47.665466080295936%2C47.575533919704064%2C-122.2825885214481%2C-122.4160114785519%2Cundefined",
+  "commons": "https://tools.wmflabs.org/wiwosm/osm-on-ol/commons-on-osm.php?zoom=undefined&lat=47.6205&lon=-122.3493",
+  "copernicus browser": "https://browser.dataspace.copernicus.eu/?zoom=undefined&lat=47.6205&lng=-122.3493",
+  "domain.com.au": "https://www.domain.com.au/sale/?displaymap=1&startloc=47.665466080295936,-122.4160114785519&endloc=47.575533919704064,-122.2825885214481",
+  "esri wayback": "https://livingatlas.arcgis.com/wayback/#mapCenter=-122.3493,47.6205,undefined",
+  "flickr": "https://www.flickr.com/map/?fLat=47.6205&fLon=-122.3493&zl=undefined",
+  "flightradar24": "http://www.flightradar24.com/47.6205,-122.3493/undefined",
+  "geo uri": "geo:47.6205,-122.3493",
+  "geocaching": "https://www.geocaching.com/map/?ll=47.6205,-122.3493&z=undefined",
+  "geohack": "https://tools.wmflabs.org/geohack/geohack.php?pagename=Test&params=47_37_13.8000_N_122_20_57.4800_W",
+  "geojson": "{ "type": "Point", "coordinates": [ -122.3493, 47.6205 ] }",
+  "geolinks": "http://geolinks.kozlenko.info/?q=47.6205,-122.3493",
+  "geolocator": "https://tools.freeside.sk/geolocator/geolocator.html?47.6205,-122.3493",
+  "geonames google": "http://www.geonames.org/maps/google_47.6205_-122.3493.html",
+  "google": "https://www.google.com/maps?ll=47.6205,-122.3493&q=47.6205,-122.3493&hl=en&t=m&z=undefined",
+  "google navigate": "https://www.google.com/maps/dir/?api=1&destination=47.6205,-122.3493",
+  "google satellite": "https://www.google.com/maps?ll=47.6205,-122.3493&q=47.6205,-122.3493&hl=en&t=h&z=undefined",
+  "google street view": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=47.6205,-122.3493",
+  "here wego": "https://wego.here.com/location/?map=47.6205,-122.3493,undefined&msg=",
+  "latlon": "47.6205,-122.3493",
+  "mapillary": "https://www.mapillary.com/app/?lat=47.6205&lng=-122.3493&z=undefined",
+  "mapquest": "https://www.mapquest.com/latlng/47.6205,-122.3493?zoom=undefined",
+  "mapy.com": "https://mapy.com/en/zakladni?x=-122.3493&y=47.6205&z=undefined&source=coor&id=-122.3493,47.6205",
+  "marinetraffic": "https://www.marinetraffic.com/en/ais/home/centerx:-122.3493/centery:47.6205/zoom:undefined",
+  "openhistoricalmap": "https://www.openhistoricalmap.org/?mlat=47.6205&mlon=-122.3493&zoom=undefined",
+  "opentopomap": "https://opentopomap.org/#marker=undefined/47.6205/-122.3493",
+  "osm": "https://www.openstreetmap.org/?mlat=47.6205&mlon=-122.3493&zoom=undefined&layers=M",
+  "osm missing streets": "http://tools.geofabrik.de/osmi/?view=highways&lon=-122.3493&lat=47.6205&zoom=undefined&overlays=name_missing_major,name_missing_minor",
+  "street-directory.com.au": "http://www.street-directory.com.au/sd_new/genmap.cgi?x=-122.3493&y=47.6205&sizex=800&sizey=800&level=5&star=6",
+  "visicom": "http://maps.visicom.ua/#lng=-122.3493;lat=47.6205;z=6;map=ukraine_en;lngm=-122.3493;latm=47.6205;",
+  "waze": "https://www.waze.com/livemap/?zoom=undefined&lat=47.6205&lon=-122.3493",
+  "wikidata": "https://tools.wmflabs.org/wikidata-todo/around.html?lat=47.6205&lon=-122.3493&radius=15&lang=en",
+  "wikimap": "https://wikimap.toolforge.org/?lat=47.6205&lon=-122.3493&zoom=undefined&lang=en",
+  "wikimapia": "http://wikimapia.org/#lang=en&lat=47.6205&lon=-122.3493&z=undefined",
+  "wikimedia commons location": "{{Location dec|47.6205|-122.3493}}",
+  "wikipedia nearby": "https://en.wikipedia.org/w/index.php?search=nearcoord%3A2km%2C47.6205%2C-122.3493&ns0=1",
+  "wikipedia template": "{{Coord |47.6205|-122.3493display=title} }",
+  "wikishootme": "https://tools.wmflabs.org/wikishootme/index.html#lat=47.6205&lng=-122.3493&zoom=undefined",
+  "windy": "https://www.windy.com/?47.6205,-122.3493,undefined",
+  "wkt": "POINT(-122.3493 47.6205)",
+  "yandex": "https://maps.yandex.ru/?ll=-122.3493,47.6205&spn={span},{span}&l=map&pt=-122.3493,47.6205&z=undefined",
+  "zillow": "http://www.zillow.com/homes/for_sale/featured_sort/47.665466080295936,-122.2825885214481,47.575533919704064,-122.4160114785519_rect/",
+}
+`;
+
+exports[`getLink for every resource: sydneyFull 1`] = `
+{
+  "acme mapper": "http://mapper.acme.com/?ll=-33.8568,151.2153&z=15&t=M&marker0=-33.8568,151.2153,Sydney%20Opera%20House",
+  "apple maps": "https://maps.apple.com/?ll=-33.8568,151.2153&q=-33.8568,151.2153&z=15",
+  "bing": "https://www.bing.com/maps/?v=2&cp=-33.8568~151.2153&style=r&lvl=15&sp=Point.-33.8568_151.2153_Sydney%20Opera%20House___",
+  "commercialrealestate.com.au": "http://www.commercialrealestate.com.au/for-sale/?bb=-33.811833919704064%2C-33.901766080295936%2C151.26944777964064%2C151.16115222035938%2C15",
+  "commons": "https://tools.wmflabs.org/wiwosm/osm-on-ol/commons-on-osm.php?zoom=15&lat=-33.8568&lon=151.2153",
+  "copernicus browser": "https://browser.dataspace.copernicus.eu/?zoom=15&lat=-33.8568&lng=151.2153",
+  "domain.com.au": "https://www.domain.com.au/sale/?displaymap=1&startloc=-33.811833919704064,151.16115222035938&endloc=-33.901766080295936,151.26944777964064",
+  "esri wayback": "https://livingatlas.arcgis.com/wayback/#mapCenter=151.2153,-33.8568,15",
+  "flickr": "https://www.flickr.com/map/?fLat=-33.8568&fLon=151.2153&zl=15",
+  "flightradar24": "http://www.flightradar24.com/-33.8568,151.2153/15",
+  "geo uri": "geo:-33.8568,151.2153",
+  "geocaching": "https://www.geocaching.com/map/?ll=-33.8568,151.2153&z=15",
+  "geohack": "https://tools.wmflabs.org/geohack/geohack.php?pagename=Test&params=33_51_24.4800_S_151_12_55.0800_E",
+  "geojson": "{ "type": "Point", "coordinates": [ 151.2153, -33.8568 ] }",
+  "geolinks": "http://geolinks.kozlenko.info/?q=-33.8568,151.2153",
+  "geolocator": "https://tools.freeside.sk/geolocator/geolocator.html?-33.8568,151.2153",
+  "geonames google": "http://www.geonames.org/maps/google_-33.8568_151.2153.html",
+  "google": "https://www.google.com/maps?ll=-33.8568,151.2153&q=-33.8568,151.2153&hl=en&t=m&z=15",
+  "google navigate": "https://www.google.com/maps/dir/?api=1&destination=-33.8568,151.2153",
+  "google satellite": "https://www.google.com/maps?ll=-33.8568,151.2153&q=-33.8568,151.2153&hl=en&t=h&z=15",
+  "google street view": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=-33.8568,151.2153",
+  "here wego": "https://wego.here.com/location/?map=-33.8568,151.2153,15&msg=Sydney%20Opera%20House",
+  "latlon": "-33.8568,151.2153",
+  "mapillary": "https://www.mapillary.com/app/?lat=-33.8568&lng=151.2153&z=15",
+  "mapquest": "https://www.mapquest.com/latlng/-33.8568,151.2153?zoom=15",
+  "mapy.com": "https://mapy.com/en/zakladni?x=151.2153&y=-33.8568&z=15&source=coor&id=151.2153,-33.8568",
+  "marinetraffic": "https://www.marinetraffic.com/en/ais/home/centerx:151.2153/centery:-33.8568/zoom:15",
+  "openhistoricalmap": "https://www.openhistoricalmap.org/?mlat=-33.8568&mlon=151.2153&zoom=15",
+  "opentopomap": "https://opentopomap.org/#marker=15/-33.8568/151.2153",
+  "osm": "https://www.openstreetmap.org/?mlat=-33.8568&mlon=151.2153&zoom=15&layers=M",
+  "osm missing streets": "http://tools.geofabrik.de/osmi/?view=highways&lon=151.2153&lat=-33.8568&zoom=15&overlays=name_missing_major,name_missing_minor",
+  "street-directory.com.au": "http://www.street-directory.com.au/sd_new/genmap.cgi?x=151.2153&y=-33.8568&sizex=800&sizey=800&level=5&star=6",
+  "visicom": "http://maps.visicom.ua/#lng=151.2153;lat=-33.8568;z=6;map=ukraine_en;lngm=151.2153;latm=-33.8568;",
+  "waze": "https://www.waze.com/livemap/?zoom=15&lat=-33.8568&lon=151.2153",
+  "wikidata": "https://tools.wmflabs.org/wikidata-todo/around.html?lat=-33.8568&lon=151.2153&radius=15&lang=en",
+  "wikimap": "https://wikimap.toolforge.org/?lat=-33.8568&lon=151.2153&zoom=15&lang=en",
+  "wikimapia": "http://wikimapia.org/#lang=en&lat=-33.8568&lon=151.2153&z=15",
+  "wikimedia commons location": "{{Location dec|-33.8568|151.2153}}",
+  "wikipedia nearby": "https://en.wikipedia.org/w/index.php?search=nearcoord%3A2km%2C-33.8568%2C151.2153&ns0=1",
+  "wikipedia template": "{{Coord |-33.8568|151.2153display=title} }",
+  "wikishootme": "https://tools.wmflabs.org/wikishootme/index.html#lat=-33.8568&lng=151.2153&zoom=15",
+  "windy": "https://www.windy.com/?-33.8568,151.2153,15",
+  "wkt": "POINT(151.2153 -33.8568)",
+  "yandex": "https://maps.yandex.ru/?ll=151.2153,-33.8568&spn={span},{span}&l=map&pt=151.2153,-33.8568&z=15",
+  "zillow": "http://www.zillow.com/homes/for_sale/featured_sort/-33.811833919704064,151.26944777964064,-33.901766080295936,151.16115222035938_rect/",
+}
+`;
+
+exports[`getResourceList 1`] = `
+[
+  {
+    "id": "bing",
+    "tags": undefined,
+  },
+  {
+    "id": "google",
+    "tags": undefined,
+  },
+  {
+    "id": "google navigate",
+    "tags": undefined,
+  },
+  {
+    "id": "google satellite",
+    "tags": [
+      "satellite",
+    ],
+  },
+  {
+    "id": "google street view",
+    "tags": [
+      "photo",
+    ],
+  },
+  {
+    "id": "esri wayback",
+    "tags": [
+      "satellite",
+    ],
+  },
+  {
+    "id": "copernicus browser",
+    "tags": [
+      "satellite",
+    ],
+  },
+  {
+    "id": "osm",
+    "tags": undefined,
+  },
+  {
+    "id": "apple maps",
+    "tags": [],
+  },
+  {
+    "id": "here wego",
+    "tags": [],
+  },
+  {
+    "id": "mapquest",
+    "tags": [],
+  },
+  {
+    "id": "mapy.com",
+    "tags": [],
+  },
+  {
+    "id": "yandex",
+    "tags": undefined,
+  },
+  {
+    "id": "visicom",
+    "tags": [
+      "country-ua",
+    ],
+  },
+  {
+    "id": "acme mapper",
+    "tags": undefined,
+  },
+  {
+    "id": "wikidata",
+    "tags": undefined,
+  },
+  {
+    "id": "commons",
+    "tags": [
+      "photo",
+    ],
+  },
+  {
+    "id": "flickr",
+    "tags": [
+      "photo",
+    ],
+  },
+  {
+    "id": "flightradar24",
+    "tags": [
+      "transport",
+    ],
+  },
+  {
+    "id": "street-directory.com.au",
+    "tags": [
+      "country-au",
+    ],
+  },
+  {
+    "id": "mapillary",
+    "tags": [
+      "photo",
+    ],
+  },
+  {
+    "id": "commercialrealestate.com.au",
+    "tags": [
+      "real estate",
+      "country-au",
+    ],
+  },
+  {
+    "id": "domain.com.au",
+    "tags": [
+      "real estate",
+      "country-au",
+    ],
+  },
+  {
+    "id": "zillow",
+    "tags": [
+      "real estate",
+      "country-us",
+    ],
+  },
+  {
+    "id": "osm missing streets",
+    "tags": [
+      "osm",
+    ],
+  },
+  {
+    "id": "opentopomap",
+    "tags": [
+      "osm",
+    ],
+  },
+  {
+    "id": "openhistoricalmap",
+    "tags": [
+      "osm",
+    ],
+  },
+  {
+    "id": "geohack",
+    "tags": [],
+  },
+  {
+    "id": "wikimapia",
+    "tags": [],
+  },
+  {
+    "id": "geocaching",
+    "tags": [],
+  },
+  {
+    "id": "waze",
+    "tags": [
+      "transport",
+    ],
+  },
+  {
+    "id": "marinetraffic",
+    "tags": [
+      "transport",
+    ],
+  },
+  {
+    "id": "windy",
+    "tags": [
+      "weather",
+    ],
+  },
+  {
+    "id": "latlon",
+    "tags": [
+      "geoformat",
+    ],
+  },
+  {
+    "id": "wkt",
+    "tags": [
+      "geoformat",
+    ],
+  },
+  {
+    "id": "geojson",
+    "tags": [
+      "geoformat",
+    ],
+  },
+  {
+    "id": "wikipedia template",
+    "tags": [
+      "geoformat",
+    ],
+  },
+  {
+    "id": "wikimedia commons location",
+    "tags": [
+      "geoformat",
+    ],
+  },
+  {
+    "id": "geo uri",
+    "tags": [
+      "geoformat",
+    ],
+  },
+  {
+    "id": "geonames google",
+    "tags": [],
+  },
+  {
+    "id": "geolinks",
+    "tags": [],
+  },
+  {
+    "id": "wikishootme",
+    "tags": undefined,
+  },
+  {
+    "id": "wikimap",
+    "tags": [
+      "photo",
+    ],
+  },
+  {
+    "id": "wikipedia nearby",
+    "tags": [],
+  },
+  {
+    "id": "geolocator",
+    "tags": undefined,
+  },
+]
+`;
+
+exports[`parseUrl 1`] = `
+[
+  {
+    "language": "en",
+    "lat": "-33.8568",
+    "lng": "151.2153",
+    "title": "",
+    "zoom": 15,
+  },
+  {
+    "language": "en",
+    "lat": "-33.8568",
+    "lng": "151.2153",
+    "title": "",
+    "zoom": 15,
+  },
+  null,
+  {
+    "language": "en",
+    "lat": "-33.8568",
+    "lng": "151.2153",
+    "title": "",
+    "zoom": 15,
+  },
+  null,
+]
+`;

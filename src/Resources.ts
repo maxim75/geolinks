@@ -40,12 +40,6 @@ export const resources: ResourceTemplate[] = [
   },
 
   {
-    id: 'fotki.yandex.ru',
-    template: 'https://fotki.yandex.ru/map/?lng={latdegdec}&lat={londegdec}&zoom={osmzoom}',
-    tags: ['photo'],
-  },
-
-  {
     id: 'visicom',
     template:
       'http://maps.visicom.ua/#lng={londegdec};lat={latdegdec};z=6;map=ukraine_en;lngm={londegdec};latm={latdegdec};',
@@ -56,11 +50,6 @@ export const resources: ResourceTemplate[] = [
     id: 'acme mapper',
     template:
       'http://mapper.acme.com/?ll={latdegdec},{londegdec}&z={osmzoom}&t=M&marker0={latdegdec},{londegdec},{titlee}',
-  },
-
-  {
-    id: 'arctic.io',
-    template: 'http://www.arctic.io/wikipedia/?lon={londegdec}&lat={latdegdec}&title={titlee}',
   },
 
   {

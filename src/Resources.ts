@@ -96,7 +96,7 @@ export const resources: ResourceTemplate[] = [
 
   {
     id: 'mapillary',
-    template: 'http://www.mapillary.com/map/search/{latdegdec}/{londegdec}/{osmzoom}',
+    template: 'https://www.mapillary.com/app/?lat={latdegdec}&lng={londegdec}&z={osmzoom}',
     tags: ['photo'],
   },
 

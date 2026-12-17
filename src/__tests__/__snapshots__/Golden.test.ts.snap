@@ -45,7 +45,7 @@ exports[`getLink for every resource: nearZero 1`] = `
   "wikishootme": "https://tools.wmflabs.org/wikishootme/index.html#lat=-0.5&lng=-0.25&zoom=3",
   "windy": "https://www.windy.com/?-0.5,-0.25,3",
   "wkt": "POINT(-0.25 -0.5)",
-  "yandex": "https://maps.yandex.ru/?ll=-0.25,-0.5&spn={span},{span}&l=map&pt=-0.25,-0.5&z=3",
+  "yandex": "https://maps.yandex.ru/?ll=-0.25,-0.5&l=map&pt=-0.25,-0.5&z=3",
   "zillow": "http://www.zillow.com/homes/for_sale/featured_sort/-0.4550339197040635,-0.20503220746831288,-0.5449660802959365,-0.29496779253168715_rect/",
 }
 `;
@@ -95,7 +95,7 @@ exports[`getLink for every resource: seattleBare 1`] = `
   "wikishootme": "https://tools.wmflabs.org/wikishootme/index.html#lat=47.6205&lng=-122.3493&zoom=undefined",
   "windy": "https://www.windy.com/?47.6205,-122.3493,undefined",
   "wkt": "POINT(-122.3493 47.6205)",
-  "yandex": "https://maps.yandex.ru/?ll=-122.3493,47.6205&spn={span},{span}&l=map&pt=-122.3493,47.6205&z=undefined",
+  "yandex": "https://maps.yandex.ru/?ll=-122.3493,47.6205&l=map&pt=-122.3493,47.6205&z=undefined",
   "zillow": "http://www.zillow.com/homes/for_sale/featured_sort/47.665466080295936,-122.2825885214481,47.575533919704064,-122.4160114785519_rect/",
 }
 `;
@@ -145,7 +145,7 @@ exports[`getLink for every resource: sydneyFull 1`] = `
   "wikishootme": "https://tools.wmflabs.org/wikishootme/index.html#lat=-33.8568&lng=151.2153&zoom=15",
   "windy": "https://www.windy.com/?-33.8568,151.2153,15",
   "wkt": "POINT(151.2153 -33.8568)",
-  "yandex": "https://maps.yandex.ru/?ll=151.2153,-33.8568&spn={span},{span}&l=map&pt=151.2153,-33.8568&z=15",
+  "yandex": "https://maps.yandex.ru/?ll=151.2153,-33.8568&l=map&pt=151.2153,-33.8568&z=15",
   "zillow": "http://www.zillow.com/homes/for_sale/featured_sort/-33.811833919704064,151.26944777964064,-33.901766080295936,151.16115222035938_rect/",
 }
 `;

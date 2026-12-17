@@ -34,6 +34,31 @@ export const resources: ResourceTemplate[] = [
   },
 
   {
+    id: 'apple maps',
+    template: 'https://maps.apple.com/?ll={latdegdec},{londegdec}&q={latdegdec},{londegdec}&z={osmzoom}',
+    tags: [],
+  },
+
+  {
+    id: 'here wego',
+    template: 'https://wego.here.com/location/?map={latdegdec},{londegdec},{osmzoom}&msg={titlee}',
+    tags: [],
+  },
+
+  {
+    id: 'mapquest',
+    template: 'https://www.mapquest.com/latlng/{latdegdec},{londegdec}?zoom={osmzoom}',
+    tags: [],
+  },
+
+  {
+    id: 'mapy.com',
+    template:
+      'https://mapy.com/en/zakladni?x={londegdec}&y={latdegdec}&z={osmzoom}&source=coor&id={londegdec},{latdegdec}',
+    tags: [],
+  },
+
+  {
     id: 'yandex',
     template:
       'https://maps.yandex.ru/?ll={londegdec},{latdegdec}&spn={span},{span}&l=map&pt={londegdec},{latdegdec}&z={osmzoom}',

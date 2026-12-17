@@ -37,3 +37,17 @@ export const wikipediaNearby: ResourceTemplate = {
   template: 'https://{language}.wikipedia.org/w/index.php?search=nearcoord%3A2km%2C{latdegdec}%2C{londegdec}&ns0=1',
   tags: [],
 };
+
+export const osmGadgetLeaflet: ResourceTemplate = {
+  id: 'osm-gadget-leaflet',
+  template:
+    'https://osm-gadget-leaflet.toolforge.org/#/?lat={latdegdec}&lon={londegdec}&zoom={osmzoom}&lang={language}',
+  tags: [],
+};
+
+export const wikipediaWorld: ResourceTemplate = {
+  id: 'wikipedia world',
+  template:
+    'https://wiwosm.toolforge.org/osm-on-ol/kml-on-ol.php?la={language}&uselang={language}&lon={londegdec}&lat={latdegdec}&rang=50&map=1',
+  tags: [],
+};

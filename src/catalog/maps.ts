@@ -119,3 +119,17 @@ export const kakaoMap: ResourceTemplate = {
   template: 'https://map.kakao.com/link/map/{titlee},{latdegdec},{londegdec}',
   tags: ['kr'],
 };
+
+export const tomtom: ResourceTemplate = {
+  id: 'tomtom',
+  template: 'https://plan.tomtom.com/en?p={latdegdec},{londegdec},{osmzoom}z',
+  tags: [],
+};
+
+// Converts WGS-84 to GCJ-02 itself.
+export const tencentMaps: ResourceTemplate = {
+  id: 'tencent maps',
+  template:
+    'https://apis.map.qq.com/uri/v1/marker?marker=coord:{latdegdec},{londegdec};title:{titlee}&coord_type=1&referer=geolinks',
+  tags: ['cn'],
+};

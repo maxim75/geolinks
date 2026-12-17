@@ -53,3 +53,22 @@ export const acmeMapperSatellite: ResourceTemplate = {
     'http://mapper.acme.com/?ll={latdegdec},{londegdec}&z={osmzoom}&t=SL&marker0={latdegdec},{londegdec},{titlee}',
   tags: ['satellite'],
 };
+
+export const blueMarble: ResourceTemplate = {
+  id: 'blue marble',
+  template: 'https://blue-marble.de/nightlights?ll={latdegdec},{londegdec}',
+  tags: ['satellite'],
+};
+
+export const earthEngineTimelapse: ResourceTemplate = {
+  id: 'earth engine timelapse',
+  template: 'https://earthengine.google.com/timelapse/#v={latdegdec},{londegdec},{osmzoom},latLng&t=3.04',
+  tags: ['satellite'],
+};
+
+// Caps the zoom at 11.
+export const zoomEarth: ResourceTemplate = {
+  id: 'zoom earth',
+  template: 'https://zoom.earth/maps/satellite/#view={latdegdec},{londegdec},{osmzoom}z',
+  tags: ['satellite'],
+};

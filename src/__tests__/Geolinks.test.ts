@@ -19,6 +19,12 @@ test('getLink domain.com.au uses NW corner as startloc and SE corner as endloc',
   expect(endLng).toBeGreaterThan(151.2153); // east
 });
 
+test('getLink mapillary', () => {
+  expect(getLink('mapillary', { lat: -33.8568, lng: 151.2153, zoom: 15 })).toBe(
+    'https://www.mapillary.com/app/?lat=-33.8568&lng=151.2153&z=15',
+  );
+});
+
 test('getResourceList', () => {
   const resources = getResourceList();
   expect(resources[0].id).toBe('bing');

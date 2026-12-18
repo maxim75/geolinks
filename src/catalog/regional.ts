@@ -258,3 +258,34 @@ export const weatherusa: ResourceTemplate = {
     'https://www.weatherusa.net/weathernet/live/?q={latdegdec},{londegdec}&zoom={osmzoom}&layers=obs-t,radar,alerts',
   tags: ['weather', 'us'],
 };
+
+// Austrian state atlases run the same WebGIS software: `center=lng,lat` in WGS-84 and a 1:N
+// `scale`, which each atlas snaps to its nearest preset.
+
+// Shows a liability notice before the map.
+export const steiermarkAtlas: ResourceTemplate = {
+  id: 'steiermark atlas',
+  template:
+    'https://gis.stmk.gv.at/wgportal/atlasmobile/map/Basiskarten/Basiskarte?center={londegdec},{latdegdec}&scale={scale}',
+  tags: ['at'],
+};
+
+export const noeAtlas: ResourceTemplate = {
+  id: 'noe atlas',
+  template:
+    'https://atlas.noe.gv.at/atlas/portal/noe-atlas/map/Planung%20und%20Kataster/Grundst%C3%BCcke?center={londegdec},{latdegdec}&scale={scale}',
+  tags: ['at'],
+};
+
+export const sagis: ResourceTemplate = {
+  id: 'sagis',
+  template:
+    'https://www.salzburg.gv.at/sagismobile/sagisonline/map/Basiskarten/Alle%20Themen?center={londegdec},{latdegdec}&scale={scale}',
+  tags: ['at'],
+};
+
+export const tirisMaps: ResourceTemplate = {
+  id: 'tiris maps',
+  template: 'https://tirismaps.tirol.gv.at/webgis/map/tiris/tirismaps?center={londegdec},{latdegdec}&scale={scale}',
+  tags: ['at'],
+};

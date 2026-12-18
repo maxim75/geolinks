@@ -133,4 +133,9 @@ export const defaultResources: ResourceTemplate[] = [
   regional.nwsForecast,
   regional.usgsTopoview,
   regional.weatherusa,
+  imagery.googleEarth,
+  regional.steiermarkAtlas,
+  regional.noeAtlas,
+  regional.sagis,
+  regional.tirisMaps,
 ];

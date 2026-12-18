@@ -72,3 +72,10 @@ export const zoomEarth: ResourceTemplate = {
   template: 'https://zoom.earth/maps/satellite/#view={latdegdec},{londegdec},{osmzoom}z',
   tags: ['satellite'],
 };
+
+// Camera looking straight down from {altitudem} metres, about as much ground as a map at that zoom.
+export const googleEarth: ResourceTemplate = {
+  id: 'google earth',
+  template: 'https://earth.google.com/web/@{latdegdec},{londegdec},0a,{altitudem}d,35y,0h,0t,0r',
+  tags: ['satellite'],
+};

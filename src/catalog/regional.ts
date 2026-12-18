@@ -289,3 +289,43 @@ export const tirisMaps: ResourceTemplate = {
   template: 'https://tirismaps.tirol.gv.at/webgis/map/tiris/tirismaps?center={londegdec},{latdegdec}&scale={scale}',
   tags: ['at'],
 };
+
+// National grids: these services take projected coordinates rather than latitude and longitude.
+
+export const streetmap: ResourceTemplate = {
+  id: 'streetmap',
+  template: 'https://www.streetmap.co.uk/grid/{osgbE}_{osgbN}_106',
+  tags: ['gb'],
+};
+
+// Level 10 is street scale; the viewer's levels don't follow web map zooms.
+export const geoportalLt: ResourceTemplate = {
+  id: 'geoportal.lt',
+  template: 'https://www.geoportal.lt/map/#x={lks94E}&y={lks94N}&l=10&s=3346',
+  tags: ['lt'],
+};
+
+export const norgeskart: ResourceTemplate = {
+  id: 'norgeskart',
+  template: 'https://norgeskart.no/?zoom={osmzoom}&lon={utm33E}&lat={utm33N}&markerLon={utm33E}&markerLat={utm33N}',
+  tags: ['topo', 'no'],
+};
+
+export const gisZh: ResourceTemplate = {
+  id: 'gis zh',
+  template: 'https://maps.zh.ch/?topic=BASISKARTEZH&scale=10000&x={swissE}&y={swissN}&markers=ring',
+  tags: ['ch'],
+};
+
+export const swisstopo: ResourceTemplate = {
+  id: 'swisstopo',
+  template:
+    'https://map.geo.admin.ch/#/map?lang={language}&center={swissE},{swissN}&z=10&crosshair=marker,{swissE},{swissN}',
+  tags: ['topo', 'ch'],
+};
+
+export const searchCh: ResourceTemplate = {
+  id: 'search.ch',
+  template: 'https://map.search.ch/{swissE},{swissN}',
+  tags: ['ch'],
+};

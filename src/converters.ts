@@ -1,7 +1,9 @@
 import { toBoundingBox } from './geo/boundingBox';
 import { toDms } from './geo/dms';
+import { lks94, toBritishNationalGrid, toSwissLv95, utm33 } from './geo/nationalGrids';
 import { zoomToAltitude, zoomToScale } from './geo/scale';
-import { ConverterMap } from './types';
+import { toTransverseMercator, utmGrid, utmZone } from './geo/transverseMercator';
+import { ConverterMap, LocationData } from './types';
 
 const pad2 = (n: number) => (n < 10 ? '0' : '') + n;
 
@@ -13,6 +15,8 @@ const toPackedDms = (deg: number) => {
   const seconds = Math.round(Math.abs(deg) * 3600);
   return `${Math.floor(seconds / 3600)}${pad2(Math.floor((seconds % 3600) / 60))}${pad2(seconds % 60)}`;
 };
+
+const utm = (data: LocationData) => toTransverseMercator(data.lat, data.lng, utmGrid(utmZone(data.lng), data.lat < 0));
 
 /** The built-in template placeholders, keyed by name without braces. */
 export const defaultConverters: ConverterMap = {
@@ -46,6 +50,19 @@ export const defaultConverters: ConverterMap = {
   // Packed degrees, minutes and whole seconds with the hemisphere: 272930N, 892148E
   latdmspacked: (data) => toPackedDms(data.lat) + (data.lat < 0 ? 'S' : 'N'),
   londmspacked: (data) => toPackedDms(data.lng) + (data.lng < 0 ? 'W' : 'E'),
+
+  // National grids, in whole metres
+  utmzone: (data) => utmZone(data.lng),
+  utmE: (data) => Math.round(utm(data)[0]),
+  utmN: (data) => Math.round(utm(data)[1]),
+  utm33E: (data) => Math.round(toTransverseMercator(data.lat, data.lng, utm33)[0]),
+  utm33N: (data) => Math.round(toTransverseMercator(data.lat, data.lng, utm33)[1]),
+  osgbE: (data) => Math.round(toBritishNationalGrid(data.lat, data.lng)[0]),
+  osgbN: (data) => Math.round(toBritishNationalGrid(data.lat, data.lng)[1]),
+  lks94E: (data) => Math.round(toTransverseMercator(data.lat, data.lng, lks94)[0]),
+  lks94N: (data) => Math.round(toTransverseMercator(data.lat, data.lng, lks94)[1]),
+  swissE: (data) => Math.round(toSwissLv95(data.lat, data.lng)[0]),
+  swissN: (data) => Math.round(toSwissLv95(data.lat, data.lng)[1]),
 
   // Bounding box around the point
   bbSouth: (data) => toBoundingBox(data).south,

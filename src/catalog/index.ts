@@ -138,4 +138,10 @@ export const defaultResources: ResourceTemplate[] = [
   regional.noeAtlas,
   regional.sagis,
   regional.tirisMaps,
+  regional.streetmap,
+  regional.geoportalLt,
+  regional.norgeskart,
+  regional.gisZh,
+  regional.swisstopo,
+  regional.searchCh,
 ];
